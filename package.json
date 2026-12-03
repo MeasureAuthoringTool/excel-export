@@ -88,5 +88,7 @@
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
   },
-  "overrides": {}
+  "overrides": {
+    "qs": "6.17.1"
+  }
 }
